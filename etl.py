@@ -13,7 +13,7 @@ MYSQL_HOST = "localhost"
 MYSQL_DB = "movie"
 
 # Extract Data
-print("📥 Extracting data from CSV files...")
+print("Extracting data from CSV files...")
 
 movies_df = pd.read_csv("movies.csv")
 ratings_df = pd.read_csv("ratings.csv")
